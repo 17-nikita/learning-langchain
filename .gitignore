@@ -1,0 +1,10 @@
+# Ignore the virtual environment (Thousands of files we don't need)
+venv/
+.venv/
+
+# Ignore environment variables (SECURITY RISK)
+.env
+
+# Ignore compiled python files
+__pycache__/
+*.pyc
