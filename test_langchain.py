@@ -11,7 +11,7 @@ load_dotenv()
 # 1. Initialize Gemini
 llm = ChatGoogleGenerativeAI(
     model="gemini-flash-latest",
-    temperature=0.0
+    temperature=0.7
 )
 
 # 2. Template
