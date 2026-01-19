@@ -15,7 +15,7 @@ llm = ChatGoogleGenerativeAI(
 )
 
 # 2. Template
-template = "Give me 5 career skills that are in high demand in {year} in it field."
+template = "Give me 5 career skills in {year}. Return the result as a JSON object with a key 'skills'."
 prompt_template = PromptTemplate.from_template(template)
 
 # 3. Chain
